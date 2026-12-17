@@ -1,2 +1,2 @@
 # Matrix-game
-Решение матричных игр симплекс-методом
+ https://roni0x.github.io/Matrix-game/
